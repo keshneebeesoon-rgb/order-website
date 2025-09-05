@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Soup Selection</title>
+</head>
+<body>
+    <h1>Choose Your Soup</h1>
+    <form action="processorder.php.txt" method="post">
+        <div>
+            <input type="radio" id="chicken" name="soup" value="Chicken Soup" required>
+            <label for="chicken"><strong>Chicken Soup</strong></label>
+            <ul>
+                <li>Chicken</li>
+                <li>Carrots</li>
+                <li>Celery</li>
+                <li>Noodles</li>
+            </ul>
+        </div>
+        <div>
+            <input type="radio" id="tomato" name="soup" value="Tomato Soup">
+            <label for="tomato"><strong>Tomato Soup</strong></label>
+            <ul>
+                <li>Tomatoes</li>
+                <li>Onions</li>
+                <li>Garlic</li>
+                <li>Basil</li>
+            </ul>
+        </div>
+        <div>
+            <input type="radio" id="vegetable" name="soup" value="Vegetable Soup">
+            <label for="vegetable"><strong>Vegetable Soup</strong></label>
+            <ul>
+                <li>Potatoes</li>
+                <li>Carrots</li>
+                <li>Peas</li>
+                <li>Corn</li>
+            </ul>
+        </div>
+        <button type="submit" onclick="alert('Your order has been submitted!')">Order Soup</button>
+    </form>
+</body>
+</html>

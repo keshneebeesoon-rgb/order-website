@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekend Orders</title>
+  <form action="processorder.php.txt" method="post" style="display:none;"></form><div id="message"></div>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    td, th {
+      border: 1px solid #aaa;
+      padding: 8px;
+      text-align: left;
+    }
+    input[type="text"] {
+      width: 90%;
+      padding: 5px;
+    }
+    .menu-img {
+      width: 50px;
+      height: auto;
+    }
+    .submit-btn {
+      padding: 5px 10px;
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Weekend Orders</h2>
+
+  <form action="processorder.php.txt" method="post">
+    <table>
+      <tr>
+        <td>First Name:</td>
+        <td><input type="text" name="firstName" required></td>
+      </tr>
+      <tr>
+        <td>Last Name:</td>
+        <td><input type="text" name="lastName" required></td>
+      </tr>
+      <tr>
+        <td>Menu Choices:</td>
+        <td>
+          <input type="checkbox" name="day" value="Saturday"> Saturday
+          <input type="checkbox" name="day" value="Sunday"> Sunday
+        </td>
+      </tr>
+      <tr>
+        <td>Room Number:</td>
+        <td>
+          <select name="room">
+            <option value="room1">Room 1</option>
+            <option value="room2">Room 2</option>
+            <option value="room3">Room 3</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Paid:</td>
+        <td>
+          <input type="radio" name="paid" value="yes"> Yes
+          <input type="radio" name="paid" value="no"> No
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <button type="submit" value="Submit order" onclick="alert('Your order has been submitted!')" class="submit-btn">Submit</button>
+          <button type="reset" class="submit-btn">Reset</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+
+  <h3>Menu</h3>
+  <table>
+    <tr>
+      <th>Day</th>
+      <th>Menu</th>
+      <th>Image</th>
+    </tr>
+    <tr>
+      <td>Saturday</td>
+      <td><p>soups</p><a href="soup.html"> See Ingredients</a></td>
+      <td><img src="Delicious Creamy Carrot Soup Recipe.jpeg" alt="Soup" class="menu-img"></td>
+    </tr>
+    <tr>
+      <td>Sunday</td>
+      <td><p>pizza</p><a href="pizza.html" target="_blank">See Ingredients</a></td>
+      <td><img src="3db2f753-3f49-4b46-be88-d1d932ecf90b.jpeg" alt="Pizza" class="menu-img"></td>
+    </tr>
+  </table>
+
+  <p>
+    <a href="http://www.pizzahut.mu"><p>see menu for other days here.</p>
+      <img src="C:\ladsheet4website\Menu decals days of the week menu stickers by PerfectlyUnperfectCo.jpeg" alt="Menus for other days" style="width:200px;">
+    </a>
+  </p>
+
+</body>
+</html>
